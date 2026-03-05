@@ -17,7 +17,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <Folder Include="Infrastructure\Migrations\" />
+    <Folder Include="Migrations\" />
     <Folder Include="Services\" />
     <Folder Include="files\" />
   </ItemGroup>

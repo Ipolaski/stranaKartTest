@@ -33,7 +33,6 @@ namespace StranaKart.Services
                     // Ожидаем наступления 02:00 MSK или сигнала остановки
                     await Task.Delay(delay, stoppingToken);
 
-                    // Запускаем импорт
                     await RunImportAsync(stoppingToken);
                 }
                 catch (TaskCanceledException)
@@ -44,7 +43,6 @@ namespace StranaKart.Services
                 }
                 catch (Exception ex)
                 {
-                    // Обработка ошибок без краха сервиса
                     _logger.LogError(ex, "Критическая ошибка в цикле импорта терминалов: {Exception}", ex.Message);
 
                     // Ждем немного перед повторной попыткой, чтобы не спамить в логи

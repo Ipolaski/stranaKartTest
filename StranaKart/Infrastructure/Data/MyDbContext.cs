@@ -2,12 +2,6 @@
 
 using StranaKart.Domain.Entities;
 
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
 namespace StranaKart.Infrastructure.Data
 {
     public class MyDbContext : DbContext
@@ -18,7 +12,6 @@ namespace StranaKart.Infrastructure.Data
 
         protected override void OnModelCreating(ModelBuilder builder)
         {
-            // Одной строкой подключаем все конфигурации из папки Configurations
             builder.ApplyConfigurationsFromAssembly(typeof(MyDbContext).Assembly);
         }
     }
